@@ -2,5 +2,5 @@
 
 version=development
 
- docker build -t learnitguide/busapp:${version} .
- docker push learnitguide/busapp:${version}
+ docker build -t sarikakalsait/busapp:${version} .
+ docker push sarikakalsait/busapp:${version}
