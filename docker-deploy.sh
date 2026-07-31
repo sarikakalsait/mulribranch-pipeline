@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version=development
-env="development"
+version=testing
+env="testing"
 
 if docker ps -a --format '{{.Names}}' | grep "${env}"
 then
